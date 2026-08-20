@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="DataHumanizada/DataHumanizada.csproj" />
+  <Project Path="DataHumanizada.Tests/DataHumanizada.Tests.csproj" />
 </Solution>
